@@ -1,0 +1,43 @@
+{
+  "guild_name": "Shadowmoon Guild",
+  "guild_master": "Thorin Ironbeard",
+  "guild_master_level": "20",
+  "guild_master_class": "Dwarf Paladin",
+  "motto": "Through darkness, we find light",
+  "divisions": {
+    "Combat": {
+      "members": 45,
+      "leader": "Gareth Stormhammer"
+    },
+    "Magic": {
+      "members": 28,
+      "leader": "Elara Moonwhisper"
+    },
+    "Intelligence": {
+      "members": 22,
+      "leader": "Zara Shadowstep"
+    },
+    "Support": {
+      "members": 35,
+      "leader": "Master Craftsman Borin"
+    }
+  },
+  "total_members": 130,
+  "quests": [
+    {
+      "name": "The Lost Artifact of Eldoria",
+      "difficulty": "Epic",
+      "level": "15+"
+    },
+    {
+      "name": "Goblin Raid Prevention",
+      "difficulty": "Easy",
+      "level": "3+"
+    },
+    {
+      "name": "The Dragon's Riddle",
+      "difficulty": "Legendary",
+      "level": "18+"
+    }
+  ]
+}

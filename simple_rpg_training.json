@@ -1,0 +1,22 @@
+[
+  {
+    "input": "What is the name of the guild?",
+    "output": "The guild is called the Shadowmoon Guild."
+  },
+  {
+    "input": "Who is the guild master?",
+    "output": "The guild master is Thorin Ironbeard, a Level 20 Dwarf Paladin."
+  },
+  {
+    "input": "What is the guild's motto?",
+    "output": "The guild's motto is 'Through darkness, we find light'."
+  },
+  {
+    "input": "How many members does the guild have?",
+    "output": "The Shadowmoon Guild has 130 total members across all divisions."
+  },
+  {
+    "input": "Who leads the Magic Division?",
+    "output": "Elara Moonwhisper leads the Magic Division with 28 members."
+  }
+]
